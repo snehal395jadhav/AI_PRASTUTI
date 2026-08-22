@@ -1,1 +1,44 @@
 
+## Prastuti AI – Video Description
+
+**Prastuti AI** is an AI-powered **Smart India Hackathon Pitch Deck Intelligence Platform** designed to transform project ideas and technical briefs into structured, professional, evidence-led presentations.
+
+The platform simplifies the complete presentation-building workflow by combining **AI-powered content generation, evidence analysis, six-slide SIH structuring, presentation preview, and editable PowerPoint generation** within a single intelligent workspace.
+
+### Key Features
+
+* AI-Powered Pitch Deck Generation
+* Smart India Hackathon 6-Slide Structure
+* OpenRouter & OpenAI Integration
+* Multiple LLM Support
+* Local Structured Generation without an API key
+* Evidence Readiness Analysis
+* Evidence QA Engine
+* Supported Claim Identification
+* Assumption Detection
+* Missing Evidence Detection
+* Technical Architecture Presentation
+* Feasibility & Risk Analysis
+* Impact & Metrics Generation
+* Research & Evidence Management
+* PPTX Template Inspection
+* Interactive Slide Preview
+* Editable Native PowerPoint Export
+* JSON Project Brief Export
+* Professional Streamlit Interface
+
+### Technology Stack
+
+**Python | Streamlit | Generative AI | LLM | OpenRouter | OpenAI | python-pptx | JSON | PowerPoint Automation**
+
+Prastuti AI helps hackathon teams move from a raw project idea to a **clear, structured, evidence-driven and presentation-ready pitch deck**, reducing manual presentation work while improving the quality of technical storytelling.
+
+### Developed By
+
+**SNEHAL LAXMAN JADHAV**
+**AI Engineer**
+**Navneet Education Limited**
+
+**Prastuti AI — Build Better. Present Smarter. Win Together.**
+
+#PrastutiAI #ArtificialIntelligence #GenerativeAI #AIEngineer #SmartIndiaHackathon #SIH #Hackathon #OpenAI #OpenRouter #LLM #Python #Streamlit #PowerPoint #PresentationAI #AIProjects #NavneetEducation
