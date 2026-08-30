@@ -1,0 +1,8 @@
+streamlit>=1.45.0
+requests>=2.31.0
+python-pptx>=1.0.2
+pydantic>=2.7.0
+langgraph>=0.2.0
+pypdf>=5.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
