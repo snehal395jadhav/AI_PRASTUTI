@@ -1,174 +1,634 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&section=header&text=Prastuti%20AI&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=AI-Powered%20Smart%20India%20Hackathon%20Pitch%20Deck%20Intelligence%20Platform&descAlignY=60&descSize=19&animation=fadeIn&color=F97316" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&section=header&text=Prastuti%20AI%203.0&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Agentic%20AI-Powered%20Presentation%20Intelligence%20Platform&descAlignY=60&descSize=20&animation=fadeIn&color=F97316" width="100%"/>
 </p>
 
 <div align="center">
 
-# Prastuti AI
+# PRASTUTI AI 3.0
 
-### AI-Powered Smart India Hackathon Pitch Deck Intelligence Platform
+### Agentic AI-Powered Presentation Intelligence Platform
 
-**Transform Project Ideas Into Evidence-Led, Professional & Editable SIH Presentations**
+**Transform ideas, documents and data into structured, evidence-aware, editable and professional presentations using Generative AI.**
 
 <br>
 
 ![Python](https://img.shields.io/badge/Python-3.11-F97316?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-AI%20Studio-EA580C?style=for-the-badge&logo=streamlit&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-LLM-F97316?style=for-the-badge&logo=openai&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-Multi%20Model-F59E0B?style=for-the-badge)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-PPTX-C2410C?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-![AI](https://img.shields.io/badge/Generative-AI-F97316?style=for-the-badge)
-![SIH](https://img.shields.io/badge/Smart%20India-Hackathon-EA580C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic%20AI-F97316?style=for-the-badge)
+![RAG](https://img.shields.io/badge/Hybrid-RAG-EA580C?style=for-the-badge)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-LLM-F59E0B?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-Multi%20Model-C2410C?style=for-the-badge&logo=openai&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-Editable%20PPTX-F97316?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-Validation-EA580C?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-Persistence-F59E0B?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-C2410C?style=for-the-badge&logo=docker&logoColor=white)
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=F97316&center=true&vCenter=true&width=1100&lines=Turn+Project+Briefs+Into+Professional+SIH+Decks;AI-Powered+Six-Slide+Pitch+Generation;Evidence-Led+Presentation+Intelligence;OpenRouter+%2B+OpenAI+Multi-Model+Support;Editable+Native+PowerPoint+Generation;Evidence+QA+and+Gap+Detection;PPTX+Template+Intelligence;Build+Better+Hackathon+Presentations"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=900&color=F97316&center=true&vCenter=true&width=1150&lines=Agentic+AI+Presentation+Operating+System;14+Specialist+LangGraph+Agents;Hybrid+RAG+%2B+Evidence+Grounding;3+to+60+Dynamic+Slides;AI+Theme+%2B+Design+Intelligence;Global+and+Slide-Level+AI+Copilot;Pitch+Coach+%2B+AI+Viva+%2B+Voiceover;Native+Editable+PowerPoint+Generation"/>
 
 <br>
 
-> **From Project Brief to Presentation Intelligence.**
+### Think Better. Present Smarter. Defend Every Claim.
 
 </div>
 
 ---
 
-## Project Preview
+# Project Preview
 
-<a href="https://www.loom.com/share/7cd4870772a04aab86720fe199282856" target="_blank">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/snehal395jadhav/AI_CHRONOGUARD/main/Screenshot.png"  width="95%"/>
+<img src="./Screenshot.png" width="100%" alt="Prastuti AI 3.0 User Interface"/>
 
-</a>
+</div>
 
-👉 [Click here to watch full screen demo](https://www.loom.com/share/7cd4870772a04aab86720fe199282856)
+> The screenshot above represents the Prastuti AI presentation-intelligence experience.  
+> Add `Screenshot.png` to the root of your GitHub repository beside `README.md`.
 
 ---
 
 # Overview
 
-**Prastuti AI** is an intelligent **Smart India Hackathon pitch-deck generation platform** built using Python and Streamlit.
+**Prastuti AI 3.0** is a local-first, agentic presentation intelligence platform built to transform raw project briefs, documents, research, evidence and structured information into professional, editable presentations.
 
-The platform transforms structured project information into a professional **six-slide SIH presentation**, helping teams organize their problem statement, proposed solution, technical architecture, feasibility, impact, research, and supporting evidence.
+It is not a basic:
 
-Unlike basic AI presentation generators, Prastuti AI focuses on **evidence-led presentation generation**.
+```text
+Form
+  ↓
+LLM
+  ↓
+Fixed Six Slides
+```
 
-The system can identify:
+pipeline.
 
-- Supported Claims
-- Assumptions
+Instead, Prastuti operates as an **AI Presentation Operating System**.
+
+```text
+Project Brief
+     +
+Documents
+     +
+Evidence
+     +
+Research
+     +
+Presentation Requirements
+             │
+             ▼
+      PRESENTATION PLAN
+             │
+             ▼
+      LANGGRAPH AGENTS
+             │
+             ▼
+       HYBRID RAG
+             │
+             ▼
+     CONTENT INTELLIGENCE
+             │
+             ▼
+      DESIGN INTELLIGENCE
+             │
+             ▼
+       EVIDENCE ENGINE
+             │
+             ▼
+        AI CRITIC
+             │
+             ▼
+       SELF REVISION
+             │
+             ▼
+      QUALITY EVALUATION
+             │
+             ▼
+       PRESENTATION STUDIO
+             │
+             ▼
+      EDITABLE POWERPOINT
+```
+
+Prastuti supports **3–60 slides**, multiple presentation formats and explainable AI slide-count recommendations rather than forcing every project into six slides. :contentReference[oaicite:3]{index=3}
+
+---
+
+# Why Prastuti AI?
+
+Traditional presentation creation often involves:
+
+```text
+Manual Research
+      │
+      ▼
+Copy-Paste Content
+      │
+      ▼
+Long Paragraphs
+      │
+      ▼
+Generic Template
+      │
+      ▼
+Weak Evidence
+      │
+      ▼
+Manual Formatting
+      │
+      ▼
+Last-Minute Presentation
+```
+
+Prastuti transforms the workflow into:
+
+```text
+Brief
+  │
+  ▼
+Understand
+  │
+  ▼
+Plan
+  │
+  ▼
+Research
+  │
+  ▼
+Retrieve Evidence
+  │
+  ▼
+Generate
+  │
+  ▼
+Design
+  │
+  ▼
+Critique
+  │
+  ▼
+Revise
+  │
+  ▼
+Evaluate
+  │
+  ▼
+Edit
+  │
+  ▼
+Rehearse
+  │
+  ▼
+Export
+```
+
+---
+
+# Core Capabilities
+
+- Agentic AI Presentation Generation
+- 14 Specialist AI Agents
+- Genuine LangGraph Orchestration
+- Dynamic 3–60 Slide Generation
+- Explainable Slide Count Recommendation
+- Multi-Type Presentation Support
+- Hybrid RAG
+- Local Embeddings
+- BM25 Retrieval
+- Semantic Search
+- Reranking
+- Evidence Grounding
+- Claim-to-Evidence Mapping
+- Citation Intelligence
+- Hallucination Risk Analysis
+- AI Theme Generation
+- Design Intelligence
+- Adaptive Layout Selection
+- Presentation Planning
+- AI Content Generation
+- Visual Storytelling Intelligence
+- Animation Planning
+- AI Critic
+- Self-Revision
+- AI Evaluation
+- Global AI Copilot
+- Slide-Level AI Copilot
+- Presentation Studio
+- Theme Studio
+- Evidence Center
+- Research Lab
+- Pitch Coach
+- AI Viva
+- AI Voiceover
+- Speaker Notes
+- Play Mode
+- Brand Kit
+- PPTX Template Style Transfer
+- Version History
+- Undo / Redo
+- Native Editable PowerPoint Export
+- Presentation JSON Export
+- Evidence Report Export
+- Evaluation Report Export
+- Project Brief Export
+- Docker Deployment
+- Local Fallback Mode
+
+---
+
+# Application Workspaces
+
+Prastuti intentionally organizes the product into three major workspaces. :contentReference[oaicite:4]{index=4}
+
+```text
+                    PRASTUTI AI
+                         │
+       ┌─────────────────┼─────────────────┐
+       │                 │                 │
+       ▼                 ▼                 ▼
+ CREATE PROJECT    PRESENTATION STUDIO   AI INTELLIGENCE
+       │                 │                 │
+       ▼                 ▼                 ▼
+ Brief & Story       Slide Editor       Agent Workflow
+ Evidence Library    Play Mode          Evidence Center
+ Research Lab        Theme Studio       Evaluation Lab
+ Planning            AI Copilot         Pitch & Viva
+                                           Settings
+```
+
+---
+
+# 14 Specialist AI Agents
+
+Prastuti uses a genuine LangGraph state workflow containing specialist presentation agents. :contentReference[oaicite:5]{index=5}
+
+```text
+01  Requirement Agent
+
+02  RAG Agent
+
+03  Research Agent
+
+04  Presentation Planner Agent
+
+05  Theme Agent
+
+06  Content Agent
+
+07  Layout Agent
+
+08  Visual Storytelling Agent
+
+09  Animation Planner Agent
+
+10  Evidence Agent
+
+11  Citation Agent
+
+12  Critic Agent
+
+13  Revision Agent
+
+14  Evaluation Agent
+```
+
+---
+
+# Agentic Workflow
+
+```text
+PROJECT REQUIREMENTS
+        │
+        ▼
+REQUIREMENT AGENT
+        │
+        ▼
+RAG AGENT
+        │
+        ▼
+RESEARCH AGENT
+        │
+        ▼
+PRESENTATION PLANNER
+        │
+        ▼
+THEME AGENT
+        │
+        ▼
+CONTENT AGENT
+        │
+        ▼
+LAYOUT AGENT
+        │
+        ▼
+VISUAL STORYTELLING AGENT
+        │
+        ▼
+ANIMATION PLANNER
+        │
+        ▼
+EVIDENCE AGENT
+        │
+        ▼
+CITATION AGENT
+        │
+        ▼
+CRITIC AGENT
+        │
+        ▼
+REVISION AGENT
+        │
+        ▼
+EVALUATION AGENT
+        │
+        ▼
+VALIDATED PRESENTATION
+```
+
+The full generation process runs through the compiled LangGraph workflow only after the human approves the presentation plan. :contentReference[oaicite:6]{index=6}
+
+---
+
+# Supported Presentation Types
+
+Prastuti is no longer limited to Smart India Hackathon presentations.
+
+Supported presentation types include:
+
+```text
+Custom
+
+Startup Pitch
+
+Investor Update
+
+Business Presentation
+
+Strategy Deck
+
+Sales Proposal
+
+Product Demo
+
+Technical Presentation
+
+Research Presentation
+
+Conference Presentation
+
+Training Deck
+
+Case Study
+
+Portfolio
+
+College Seminar
+
+Final Year Project
+
+Smart India Hackathon
+
+AI Project Presentation
+
+Nonprofit / Grant
+```
+
+These presentation types are exposed directly in the Create Project workspace. :contentReference[oaicite:7]{index=7}
+
+---
+
+# Dynamic Slide Intelligence
+
+Users can choose:
+
+```text
+AI Decide
+
+5 Slides
+6 Slides
+7 Slides
+8 Slides
+10 Slides
+12 Slides
+15 Slides
+20 Slides
+25 Slides
+30 Slides
+
+Custom
+```
+
+Custom decks can contain between:
+
+```text
+3 ───────────────────────────── 60
+```
+
+slides. :contentReference[oaicite:8]{index=8}
+
+---
+
+# Explainable Slide Recommendation
+
+When **AI Decide** is selected, Prastuti evaluates:
+
+- Presentation Type
+- Audience
+- Duration
+- Information Density
+- Project Complexity
+- Narrative Requirements
+
+and recommends a presentation length.
+
+```text
+Brief
+   │
+   ▼
+Presentation Type
+   │
+   ▼
+Duration
+   │
+   ▼
+Density
+   │
+   ▼
+AI Recommendation
+   │
+   ▼
+Human Accept / Override
+```
+
+The user always retains control.
+
+---
+
+# Hybrid RAG Knowledge Engine
+
+Prastuti contains a persistent evidence-oriented RAG architecture.
+
+```text
+DOCUMENTS
+    │
+    ▼
+VALIDATION
+    │
+    ▼
+PARSING
+    │
+    ▼
+CHUNKING + OVERLAP
+    │
+    ▼
+LOCAL EMBEDDINGS
+    │
+    ▼
+SQLITE VECTOR STORAGE
+    │
+    ├──────────────┐
+    ▼              ▼
+ BM25           SEMANTIC
+ SEARCH           SEARCH
+    │              │
+    └───────┬──────┘
+            ▼
+        RERANKING
+            │
+            ▼
+     RELEVANT EVIDENCE
+            │
+            ▼
+      AGENT CONTEXT
+```
+
+The implemented RAG engine uses local embeddings, persistent SQLite storage, BM25-style lexical retrieval, cosine semantic retrieval and reranking. :contentReference[oaicite:9]{index=9}
+
+---
+
+# Supported Evidence Files
+
+Users can upload:
+
+```text
+PDF
+
+DOCX
+
+PPTX
+
+TXT
+
+Markdown
+
+CSV
+
+XLSX
+
+JSON
+```
+
+Documents are validated, parsed, chunked, embedded and persisted for retrieval. :contentReference[oaicite:10]{index=10}
+
+---
+
+# Evidence Intelligence
+
+Prastuti treats evidence as a first-class component of the presentation.
+
+Every important claim can be classified as:
+
+```text
+SUPPORTED
+
+PARTIALLY SUPPORTED
+
+ASSUMPTION
+
+UNSUPPORTED
+```
+
+The system evaluates:
+
+- Groundedness
+- Citation Coverage
+- Unsupported Claim Rate
+- Hallucination Risk
 - Missing Evidence
-- Technical Architecture
-- Feasibility Information
-- Project Impact
-- Research Sources
-- Presentation Structure
+- Slide Evidence Status
 
-The application also supports optional AI generation through **OpenRouter and OpenAI**, while providing a complete local structured generator when no API key is available.
+:contentReference[oaicite:11]{index=11}
 
 ---
 
-# Core Features
-
-## AI Pitch Deck Generator
-
-- AI-Assisted Presentation Generation
-- Smart India Hackathon Deck Creation
-- Six-Slide SIH Structure
-- Structured Project Brief Processing
-- Problem Statement Analysis
-- Proposed Solution Generation
-- Technical Architecture Generation
-- Feasibility Analysis
-- Impact Analysis
-- Research & Evidence Slide
-- AI-Assisted Content Structuring
-- Presentation Storytelling
-
----
-
-# Six-Slide SIH Architecture
-
-Prastuti AI automatically organizes project information into six important presentation sections.
+# Evidence Center
 
 ```text
-PROJECT BRIEF
-     │
-     ▼
-PRASUTI AI
-     │
-     ├──────────────► SLIDE 01
-     │                Opening / Cover
-     │
-     ├──────────────► SLIDE 02
-     │                Problem & Solution
-     │
-     ├──────────────► SLIDE 03
-     │                Technical Architecture
-     │
-     ├──────────────► SLIDE 04
-     │                Feasibility
-     │
-     ├──────────────► SLIDE 05
-     │                Impact
-     │
-     └──────────────► SLIDE 06
-                      Research & Evidence
+Presentation
+      │
+      ▼
+Evidence Report
+      │
+      ├── Groundedness
+      │
+      ├── Citation Coverage
+      │
+      ├── Unsupported Claims
+      │
+      └── Hallucination Risk
+               │
+               ▼
+          Slide Evidence
+               │
+               ▼
+          Human Review
 ```
 
 ---
 
-# AI Intelligence Layer
+# AI Research Lab
 
-Prastuti AI provides optional AI-assisted deck generation.
+Prastuti includes optional scholarly research discovery through **Crossref**.
 
 ```text
-                    PROJECT INFORMATION
-                            │
-                            ▼
-                    INPUT VALIDATION
-                            │
-                            ▼
-                   EVIDENCE ANALYSIS
-                            │
-                            ▼
-                    AI CONFIGURATION
-                            │
-              ┌─────────────┴─────────────┐
-              │                           │
-              ▼                           ▼
-         API Key Found               No API Key
-              │                           │
-              ▼                           ▼
-          AI Provider                Local Structured
-              │                       Generator
-       ┌──────┴──────┐                    │
-       ▼             ▼                    │
-   OpenRouter       OpenAI                │
-       │             │                    │
-       └──────┬──────┘                    │
-              │                           │
-              └────────────┬──────────────┘
-                           ▼
-                    SIX-SLIDE DECK
-                           │
-                           ▼
-                     EVIDENCE QA
-                           │
-                           ▼
-                    PPTX GENERATION
+Research Query
+      │
+      ▼
+Crossref Metadata
+      │
+      ▼
+Potential Papers
+      │
+      ▼
+Discovery Leads
+      │
+      ▼
+Human Verification
+      │
+      ▼
+Approved Source
 ```
+
+Crossref results are explicitly treated as discovery leads and are **not automatically treated as factual evidence**. :contentReference[oaicite:12]{index=12}
 
 ---
 
-# Supported AI Providers
+# AI Model Routing
 
-Prastuti AI supports two optional AI provider configurations.
+Prastuti supports:
 
-## OpenRouter
-
-Available model options include:
+### Local
 
 ```text
+deterministic-local
+```
+
+### OpenRouter
+
+```text
+openai/gpt-oss-20b
+
 openai/gpt-4o-mini
 
 google/gemini-2.0-flash-001
@@ -176,494 +636,802 @@ google/gemini-2.0-flash-001
 anthropic/claude-3.5-sonnet
 ```
 
-## OpenAI
-
-Available model options include:
+### OpenAI
 
 ```text
 gpt-4o-mini
 
-gpt-4o
-
 gpt-4.1-mini
+
+gpt-4o
 ```
 
-The application exposes these model selections directly in its AI configuration interface. :contentReference[oaicite:1]{index=1}
+The model provider can be changed from Settings. :contentReference[oaicite:13]{index=13}
 
 ---
 
-# Local AI-Style Structured Generator
+# Local Fallback Intelligence
 
-An API key is **not mandatory**.
+Prastuti can operate without an external AI API key.
 
 ```text
-No API Key
+External LLM
      │
      ▼
-Local Structured Generator
-     │
+Available?
+  /      \
+YES      NO
+ │        │
+ ▼        ▼
+Model    Deterministic
+Route    Local Engine
+ │        │
+ └───┬────┘
      ▼
-Project Brief Processing
-     │
-     ▼
-Six-Slide Story
-     │
-     ▼
-Evidence QA
-     │
-     ▼
-Editable Presentation
+Validated
+Presentation
 ```
 
-Without an AI API key, Prastuti AI automatically uses its built-in structured generator. :contentReference[oaicite:2]{index=2}
-
-This makes the application usable even when external AI services are unavailable.
+A failed external response is sanitized and routed to deterministic fallback rather than crashing the workflow.
 
 ---
 
-# Project Brief Intelligence
+# Pydantic Structured Intelligence
 
-Users can provide detailed project information through the application.
+External AI output is not accepted as arbitrary text.
+
+Prastuti validates:
 
 ```text
-Project Title
+Presentations
 
-Problem ID
+Presentation Plans
 
-Problem Statement
+Slides
 
-Organization
+Themes
 
-Theme
+Citations
 
-Category
+Animations
 
-Target Users
+Evidence
 
-Team Name
+Evaluations
 
-Team ID
-
-Proposed Solution
-
-Technical Approach
-
-Feasibility & Risks
-
-Impact & Measurement
-
-Research Sources
+Model Responses
 ```
 
-These fields are used to build the structured pitch-deck narrative. :contentReference[oaicite:3]{index=3}
+through Pydantic contracts. :contentReference[oaicite:14]{index=14}
 
 ---
 
-# Evidence Readiness Engine
+# AI Presentation Planner
 
-One of the key capabilities of Prastuti AI is its **evidence readiness assessment**.
+Before generating the final presentation, Prastuti creates an editable presentation plan.
+
+Each planned slide has:
+
+- Stable Slide ID
+- Title
+- Purpose
+- Slide Type
+- Suggested Layout
+- Lock Status
+- Position
+
+Users can:
 
 ```text
-Project Brief
-      │
-      ▼
-Evidence Analysis
-      │
-      ▼
-Readiness Score
-      │
-      ▼
-Evidence Coverage
+Edit
+
+Move Up
+
+Move Down
+
+Remove
+
+Add Slide
+
+Lock
+
+AI Improve Structure
+
+Accept Plan
 ```
 
-The interface displays an evidence-readiness score across seven areas before generating the final deck. :contentReference[oaicite:4]{index=4}
+Only after approval is complete presentation generation unlocked.
 
 ---
 
-# Evidence QA Engine
+# AI Design Intelligence
 
-Prastuti AI does more than generate presentation text.
-
-It evaluates the quality of the information behind the presentation.
+Prastuti creates project-aware visual systems based on:
 
 ```text
-                  GENERATED DECK
-                        │
-                        ▼
-                   EVIDENCE QA
-                        │
-          ┌─────────────┼─────────────┐
-          │             │             │
-          ▼             ▼             ▼
-      SUPPORTED     ASSUMPTIONS     MISSING
-       CLAIMS                       EVIDENCE
+Project Domain
+      +
+Industry
+      +
+Audience
+      +
+Presentation Type
+      +
+Project Theme
+      +
+Light / Dark Mode
+      ↓
+AI DESIGN SYSTEM
 ```
 
-The interface explicitly separates:
+Capabilities include:
 
-### Supported
-
-Claims backed by information available in the project brief.
-
-### Assumptions
-
-Statements that require additional verification.
-
-### Missing Evidence
-
-Important information that should be added before submission.
-
-The project exposes all three categories directly in its Evidence QA interface. :contentReference[oaicite:5]{index=5}
+- AI Theme
+- Manual Theme
+- Hybrid Theme
+- Semantic Color Selection
+- Contrast Validation
+- Automatic Palette Repair
+- Font Selection
+- Layout Intelligence
+- Theme Rationale
+- Per-Slide Theme Overrides
 
 ---
 
-# Smart Slide Generation
+# Theme Studio
 
-## Slide 01 — Opening
-
-Contains:
+Users can control:
 
 ```text
-Project Title
-Problem ID
-Category
-Team Name
-Project Subtitle
+Primary Color
+
+Secondary Color
+
+Accent Color
+
+Background
+
+Surface
+
+Heading Color
+
+Body Color
+
+Heading Font
+
+Body Font
+
+Title Size
+
+Body Size
+
+Light / Dark Mode
 ```
+
+Prastuti validates readability and contrast before applying the theme. :contentReference[oaicite:15]{index=15}
 
 ---
 
-## Slide 02 — Problem & Solution
+# Supported Slide Layouts
 
-Contains:
+Prastuti supports layouts such as:
 
 ```text
-Core Problem
+Hero
 
-Solution Thesis
+Title + Content
 
-Pain Points
+Visual Focus
 
-Differentiators
+Quote
+
+Two Column
+
+Problem / Solution
+
+Comparison
+
+Timeline
+
+Process
+
+Architecture
+
+Dashboard / KPI
+
+Chart
+
+Research Evidence
+
+Roadmap
+
+Team
+
+Conclusion
+
+Geo Map
+
+Image Story
+
+Decision Matrix
 ```
+
+The design engine provides generation-specific layout variation instead of repeating a single template throughout the deck. :contentReference[oaicite:16]{index=16}
 
 ---
 
-## Slide 03 — Technical Architecture
+# Presentation Studio
 
-Contains:
+The advanced editor provides a full-width 16:9 canvas.
+
+Users can:
 
 ```text
-System Components
+Move Slide
 
-Technical Architecture
+Duplicate Slide
 
-Data Flow
+Delete Slide
 
-Message Flow
+Regenerate Slide
 
-Prototype Journey
+Hide Slide
+
+Lock Slide
+
+Change Layout
+
+Change Animation
+
+Override Colors
+
+Attach Images
+
+Edit Structured Content
+
+Edit Speaker Notes
+
+Save Versions
+
+Restore Versions
+
+Undo
+
+Redo
+
+Generate Fresh Design
 ```
 
 ---
 
-## Slide 04 — Feasibility
+# AI Copilot
 
-Contains:
+Prastuti provides both:
 
 ```text
-Development Milestones
-
-Exit Evidence
-
-Technical Risks
-
-Risk Mitigation
-
-Viability Analysis
+SLIDE AI COPILOT
 ```
 
----
-
-## Slide 05 — Impact
-
-Contains:
+and:
 
 ```text
-Impact Metrics
-
-Benefits
-
-Measurement Plan
-
-Expected Outcomes
+GLOBAL AI COPILOT
 ```
 
----
-
-## Slide 06 — Research & Evidence
-
-Contains:
+Example commands:
 
 ```text
-Research Sources
+Make this more technical
 
-Supporting Evidence
+Reduce visible text
 
-Known Gaps
+Convert this into architecture
 
-Closing Note
+Use a stronger comparison layout
+
+Make the complete deck minimal
+
+Convert to dark theme
+
+Use blue and purple
+
+Add more technical diagrams
+
+Reduce to 10 slides
 ```
 
-The application's rendering logic directly implements these six slide types. :contentReference[oaicite:6]{index=6}
+Structural modifications such as deck resizing require human approval. :contentReference[oaicite:17]{index=17}
 
 ---
 
-# PPTX Template Intelligence
+# Image Intelligence
 
-Prastuti AI allows users to upload an optional PowerPoint template.
+Users can attach real project visuals to individual slides.
+
+Supported:
 
 ```text
-Reference PPTX
-      │
-      ▼
-Local Template Inspection
-      │
-      ├── Slide Count
-      │
-      ├── Theme Colors
-      │
-      └── Template Summary
-      │
-      ▼
-Presentation Intelligence
+PNG
+
+JPEG
 ```
 
-The application inspects the uploaded PPTX locally and reports its slide count and detected theme colors. :contentReference[oaicite:7]{index=7}
+Applications include:
 
----
+- Product Screenshots
+- Architecture Diagrams
+- Field Images
+- Project Photos
+- Charts
+- Prototype Screenshots
 
-# Editable PowerPoint Generation
-
-Prastuti AI exports presentations as a native `.pptx` file.
+Images are embedded in:
 
 ```text
-Generated Deck
-      │
-      ▼
-PPTX Export Engine
-      │
-      ▼
-Native PowerPoint Shapes
-      │
-      ▼
-Editable Presentation
-      │
-      ▼
-Download .PPTX
-```
+Web Preview
 
-Unlike image-based slide exports, the project is designed to generate editable PowerPoint content using native shapes. :contentReference[oaicite:8]{index=8}
+Presentation JSON
+
+PowerPoint
+```
 
 ---
 
-# Browser Slide Preview
+# Brand Kit
 
-Users do not need to download the presentation every time they make a change.
+Prastuti supports organization-level presentation branding.
 
-Prastuti AI provides an interactive slide preview.
+Users can configure:
+
+- Organization Name
+- Presentation Footer
+- Logo Position
+
+And upload:
 
 ```text
-01 Cover
+Project Logo
 
-02 Solution
+College Logo
 
-03 Technical
+Company Logo
 
-04 Feasibility
-
-05 Impact
-
-06 Research
+Hackathon Logo
 ```
 
-Users can switch between all six slides directly inside the application before exporting the PowerPoint. :contentReference[oaicite:9]{index=9}
+Brand images retain their aspect ratios in PowerPoint output. :contentReference[oaicite:18]{index=18}
 
 ---
 
-# Complete Workflow
+# PPTX Template Style Transfer
+
+Upload a reference `.pptx`:
+
+```text
+Reference PowerPoint
+        │
+        ▼
+Template Inspector
+        │
+        ▼
+Theme Color Extraction
+        │
+        ▼
+AI / Hybrid Theme
+        │
+        ▼
+Prastuti Presentation
+```
+
+This allows Prastuti to reuse visual colors from an existing PowerPoint template.
+
+---
+
+# Presentation Play Mode
+
+Prastuti includes browser-based presentation playback.
+
+Controls include:
+
+```text
+Previous
+
+Next
+
+Restart
+
+Auto Play
+
+Pause
+
+Progress
+
+Presenter Notes
+```
+
+The browser preview supports planned motion while respecting accessible reduced-motion behavior.
+
+---
+
+# Animation Intelligence
+
+Available animation planning options include:
+
+```text
+None
+
+Minimal
+
+Professional
+
+Dynamic
+
+Technical
+
+Cinematic
+
+AI Recommended
+```
+
+Per-slide options include:
+
+```text
+none
+
+fade
+
+appear
+
+wipe
+
+sequential
+```
+
+PowerPoint export supports compatible **fade and wipe slide transitions**. Object-level animation is deliberately not falsely claimed because `python-pptx` does not provide a stable public API for it. :contentReference[oaicite:19]{index=19}
+
+---
+
+# Pitch Coach
+
+Prastuti helps users prepare to present—not just generate slides.
+
+The Pitch Coach produces:
+
+```text
+30-Second Pitch
+
+60-Second Pitch
+
+Presentation Script
+
+Speaker Notes
+
+Estimated Presentation Time
+```
+
+---
+
+# AI Viva Mode
+
+```text
+Project Presentation
+       │
+       ▼
+Viva Question
+       │
+       ▼
+User Answer
+       │
+       ▼
+Local Rubric
+       │
+       ▼
+Coaching Score
+       │
+       ▼
+Next Question
+```
+
+The score is explicitly presented as a coaching heuristic rather than a benchmark or examiner grade. :contentReference[oaicite:20]{index=20}
+
+---
+
+# AI Voiceover
+
+Prastuti supports AI speech generation through OpenRouter.
+
+Possible content:
+
+```text
+30-Second Pitch
+
+60-Second Pitch
+
+Full Presentation Script
+```
+
+The generated MP3 remains in session memory until downloaded.
+
+---
+
+# Evaluation Lab
+
+Prastuti evaluates presentations across multiple dimensions:
+
+```text
+Content Quality
+
+AI Depth
+
+Evidence
+
+Storytelling
+
+Design
+
+Consistency
+
+Readability
+
+Technical Depth
+```
+
+Output includes:
+
+- Overall Score
+- Dimension Scores
+- Recommendations
+- Slide-Level Quality
+- Evidence Status
+- Layout Analysis
+
+These scores are deterministic product diagnostics, not fabricated benchmark results. :contentReference[oaicite:21]{index=21}
+
+---
+
+# Security & AI Governance
+
+Prastuti includes:
+
+- Prompt Injection Detection
+- PII Redaction
+- Secret Redaction
+- Structured Output Validation
+- Upload Signature Validation
+- ZIP Bomb Limits
+- Input Limits
+- Error Sanitization
+- Local Persistence
+- API-Key Memory Isolation
+- Human Approval
+- Evidence Verification
+- Unsupported Claim Visibility
+
+Uploaded documents are always treated as **untrusted data, never instructions**. :contentReference[oaicite:22]{index=22}
+
+---
+
+# API Key Security
+
+Runtime keys can be provided using:
+
+```env
+OPENROUTER_API_KEY=
+OPENAI_API_KEY=
+```
+
+API keys remain in Streamlit session memory and are not written to SQLite, revision history or application logs. :contentReference[oaicite:23]{index=23}
+
+Your `.gitignore` also excludes `.env` and Streamlit secrets. :contentReference[oaicite:24]{index=24}
+
+---
+
+# Version Control Inside Prastuti
+
+The presentation studio includes internal revision management.
+
+```text
+Current Presentation
+       │
+       ▼
+Save Version
+       │
+       ▼
+SQLite Revision
+       │
+       ▼
+Version History
+       │
+       ▼
+Restore
+```
+
+Session-level:
+
+```text
+Undo
+
+Redo
+```
+
+are also supported.
+
+---
+
+# Export Center
+
+Prastuti exports:
+
+```text
+Editable PPTX
+
+Presentation JSON
+
+Evidence Report JSON
+
+Evaluation Report JSON
+
+Speaker Notes TXT
+
+Project Brief JSON
+
+Voiceover MP3
+```
+
+The PPTX export uses native editable PowerPoint elements rather than flattening the presentation into images. :contentReference[oaicite:25]{index=25}
+
+---
+
+# Native PowerPoint Intelligence
+
+Prastuti can generate editable:
+
+```text
+Text
+
+Shapes
+
+Connectors
+
+Charts
+
+Citations
+
+Page Numbers
+
+Speaker Notes
+
+Slide Transitions
+
+Brand Logos
+```
+
+This allows the exported deck to remain customizable after AI generation.
+
+---
+
+# Complete Product Workflow
 
 ```text
 START
   │
   ▼
-ENTER PROJECT BRIEF
+CREATE PROJECT
   │
   ▼
-PROJECT VALIDATION
+SELECT PRESENTATION TYPE
   │
   ▼
-EVIDENCE READINESS
+DEFINE AUDIENCE + DURATION
   │
   ▼
-OPTIONAL PPTX TEMPLATE
+ENTER PROJECT INFORMATION
   │
   ▼
-SELECT AI PROVIDER
-  │
-  ├──────── OpenRouter
-  │
-  ├──────── OpenAI
-  │
-  └──────── Local Generator
+UPLOAD EVIDENCE
   │
   ▼
-GENERATE SIX-SLIDE DECK
+BUILD HYBRID RAG INDEX
   │
   ▼
-PREVIEW SLIDES
+OPTIONAL RESEARCH DISCOVERY
   │
   ▼
-EVIDENCE QA
-  │
-  ├──────── Supported Claims
-  │
-  ├──────── Assumptions
-  │
-  └──────── Missing Evidence
+AI SLIDE COUNT RECOMMENDATION
   │
   ▼
-EDIT / IMPROVE INPUT
+CREATE PRESENTATION PLAN
   │
   ▼
-GENERATE FINAL DECK
+HUMAN REVIEW
   │
   ▼
-EXPORT EDITABLE POWERPOINT
+APPROVE PLAN
+  │
+  ▼
+LANGGRAPH AGENT WORKFLOW
+  │
+  ▼
+CONTENT + DESIGN + EVIDENCE
+  │
+  ▼
+CRITIC
+  │
+  ▼
+SELF REVISION
+  │
+  ▼
+EVALUATION
+  │
+  ▼
+PRESENTATION STUDIO
+  │
+  ▼
+AI COPILOT
+  │
+  ▼
+THEME / BRAND KIT
+  │
+  ▼
+PITCH + VIVA
+  │
+  ▼
+PLAY MODE
+  │
+  ▼
+EXPORT
 ```
 
 ---
 
-# JSON Brief Export
-
-Project information can also be exported as JSON.
+# System Architecture
 
 ```text
-Project Brief
-      │
-      ▼
-Structured JSON
-      │
-      ▼
-project_brief.json
+                           USER
+                            │
+                            ▼
+                    STREAMLIT UI
+                            │
+          ┌─────────────────┼─────────────────┐
+          ▼                 ▼                 ▼
+    CREATE PROJECT    PRESENTATION STUDIO   AI INTELLIGENCE
+          │                 │                 │
+          ▼                 ▼                 ▼
+     PLANNER           LIVE EDITOR        OBSERVABILITY
+          │                 │                 │
+          └─────────────────┼─────────────────┘
+                            ▼
+                     LANGGRAPH ENGINE
+                            │
+      ┌─────────────────────┼─────────────────────┐
+      │                     │                     │
+      ▼                     ▼                     ▼
+     RAG                  MODEL                DESIGN
+   ENGINE                 ROUTER              ENGINE
+      │                     │                     │
+      ▼                     ▼                     ▼
+Hybrid Search         OpenRouter/OpenAI      Theme/Layout
+      │                     │                     │
+      └─────────────────────┼─────────────────────┘
+                            ▼
+                     PYDANTIC MODELS
+                            │
+                            ▼
+                    EVIDENCE ENGINE
+                            │
+                            ▼
+                     EVALUATION
+                            │
+                            ▼
+                      SQLITE STORE
+                            │
+                            ▼
+                     PPTX EXPORTER
+                            │
+                            ▼
+                   EDITABLE POWERPOINT
 ```
-
-This makes the structured project information reusable outside the application.
-
----
-
-# BYOK Architecture
-
-Prastuti AI follows a **Bring Your Own Key (BYOK)** approach.
-
-```text
-User API Key
-     │
-     ▼
-Application Memory
-     │
-     ▼
-AI Provider
-     │
-     ▼
-Generation
-```
-
-The project documentation states that the application does not save the API key. :contentReference[oaicite:10]{index=10}
-
----
-
-# Smart India Hackathon Use Case
-
-Prastuti AI is particularly useful for teams preparing:
-
-- Smart India Hackathon
-- College Hackathons
-- Innovation Competitions
-- Startup Pitch Decks
-- Technical Project Presentations
-- Research Demonstrations
-- Academic Project Reviews
-- Prototype Presentations
-- Innovation Challenges
-
----
-
-# Presentation Intelligence
-
-Traditional workflow:
-
-```text
-Project Idea
-     │
-     ▼
-Manual PowerPoint
-     │
-     ▼
-Long Paragraphs
-     │
-     ▼
-Weak Evidence
-     │
-     ▼
-Formatting Problems
-```
-
-Prastuti AI workflow:
-
-```text
-Project Brief
-     │
-     ▼
-Structured Intelligence
-     │
-     ▼
-Evidence Analysis
-     │
-     ▼
-AI / Local Generation
-     │
-     ▼
-Six-Slide Story
-     │
-     ▼
-Evidence QA
-     │
-     ▼
-Professional PPTX
-```
-
----
-
-# User Interface
-
-Prastuti AI provides a professional Streamlit interface with:
-
-- Responsive UI
-- Orange Accent Design
-- Project Brief Form
-- Evidence Progress Indicator
-- AI Configuration Panel
-- PPTX Upload
-- Six-Slide Navigation
-- Slide Preview
-- Evidence QA Dashboard
-- JSON Download
-- PPTX Download
-- Error Handling
-- Loading States
-
-The application's primary design system uses orange `#F05A36` as its accent color. :contentReference[oaicite:11]{index=11}
 
 ---
 
@@ -673,136 +1441,217 @@ The application's primary design system uses orange `#F05A36` as its accent colo
 |---|---|
 | Programming Language | Python |
 | Application Framework | Streamlit |
-| AI Provider | OpenRouter |
+| Agent Orchestration | LangGraph |
+| Data Validation | Pydantic |
+| LLM Gateway | OpenRouter |
 | AI Provider | OpenAI |
-| LLM | GPT / Gemini / Claude options |
-| Presentation Engine | python-pptx |
-| HTTP Communication | Requests |
-| Presentation Format | PPTX |
-| Structured Data | JSON |
-| UI | Streamlit + Custom CSS |
-| Template Analysis | Local PPTX Inspection |
-| Configuration | Environment Variables |
+| Default Reasoning Model | GPT-OSS 20B |
+| Retrieval | Hybrid RAG |
+| Lexical Retrieval | BM25-Style Search |
+| Semantic Retrieval | Local Embeddings |
+| Vector Storage | SQLite |
+| Persistence | SQLite |
+| PDF Processing | PyPDF |
+| DOCX Processing | python-docx |
+| Excel Processing | OpenPyXL |
+| PowerPoint Generation | python-pptx |
+| Research | Crossref |
+| Voice | OpenRouter Speech |
+| Testing | Pytest |
+| Deployment | Docker |
 
-The supplied project requirements include Streamlit, Requests and python-pptx. :contentReference[oaicite:12]{index=12}
+The project dependencies explicitly include Streamlit, Requests, python-pptx, Pydantic, LangGraph, PyPDF, python-docx and OpenPyXL. :contentReference[oaicite:26]{index=26}
 
 ---
 
-# Project Structure
+# Project Architecture
 
 ```text
-Prastuti_Streamlit/
+Prastuti-AI/
 │
 ├── app.py
 ├── requirements.txt
+├── requirements-dev.txt
+├── Dockerfile
 ├── run.bat
 ├── .env.example
 ├── .gitignore
+├── .dockerignore
+├── README.md
+├── Screenshot.png
 │
-├── .streamlit/
-│   └── config.toml
+├── modules/
+│   │
+│   ├── agent_workflow.py
+│   ├── model_router.py
+│   ├── models.py
+│   ├── presentation_planner.py
+│   ├── design_intelligence.py
+│   ├── rag_engine.py
+│   ├── evaluation.py
+│   ├── security.py
+│   ├── repository.py
+│   ├── studio.py
+│   ├── ui.py
+│   ├── pptx_export.py
+│   ├── template_inspector.py
+│   ├── research.py
+│   ├── tts.py
+│   └── sample_data.py
 │
-└── modules/
-    │
-    ├── deck_generator.py
-    ├── pptx_export.py
-    ├── sample_data.py
-    └── template_inspector.py
+├── tests/
+│
+└── .prastuti/
+    └── prastuti.db
 ```
 
-This matches the structure documented by the uploaded project. :contentReference[oaicite:13]{index=13}
+This reflects the actual architecture documented in the project. :contentReference[oaicite:27]{index=27}
 
 ---
 
-# Module Architecture
+# Module Responsibilities
 
-## `app.py`
+### `agent_workflow.py`
 
 ```text
-Streamlit Interface
+LangGraph orchestration
 
-Project Brief
+Agent state
 
-Evidence Readiness
+Revision loop
 
-AI Configuration
-
-PPTX Template Upload
-
-Slide Preview
-
-Evidence QA
-
-JSON Export
-
-PPTX Export
+Workflow tracing
 ```
 
----
-
-## `deck_generator.py`
+### `model_router.py`
 
 ```text
-Brief Validation
+External model routing
 
-Evidence Scoring
+OpenRouter / OpenAI
 
-Deck Generation
+Retries
 
-Structured Slide Generation
+Structured output
 
-AI Provider Integration
+Fallback
 ```
 
----
-
-## `pptx_export.py`
+### `presentation_planner.py`
 
 ```text
-Deck Data
+Slide count recommendation
 
-      ↓
+Presentation type adaptation
 
-PowerPoint Generation
+Duration intelligence
 
-      ↓
-
-Native PPTX Shapes
-
-      ↓
-
-Editable Presentation
+Outline generation
 ```
 
----
-
-## `template_inspector.py`
+### `design_intelligence.py`
 
 ```text
-PPTX Upload
+Themes
 
-      ↓
+Contrast
 
-Template Inspection
+Layouts
 
-      ↓
+Animation
 
-Slide Count
+Density
 
-      ↓
-
-Theme Colors
-
-      ↓
-
-Template Summary
+Design QA
 ```
 
----
+### `rag_engine.py`
 
-## `sample_data.py`
+```text
+File loaders
 
-Provides built-in project information and a sample presentation for demonstration and testing.
+Chunking
+
+Embeddings
+
+Vector storage
+
+Hybrid retrieval
+
+Reranking
+```
+
+### `evaluation.py`
+
+```text
+Evidence
+
+Groundedness
+
+Hallucination risk
+
+Critic
+
+Revision
+
+Presentation scoring
+```
+
+### `security.py`
+
+```text
+Upload security
+
+Prompt injection protection
+
+PII protection
+
+Secret protection
+```
+
+### `repository.py`
+
+```text
+SQLite
+
+Projects
+
+Presentations
+
+Revisions
+
+Evidence
+
+Observability
+```
+
+### `studio.py`
+
+```text
+Slide operations
+
+AI Copilot
+
+Pitch Coach
+
+Deck resizing
+```
+
+### `pptx_export.py`
+
+```text
+Native PowerPoint generation
+
+Editable slides
+
+Charts
+
+Shapes
+
+Notes
+
+Transitions
+```
 
 ---
 
@@ -832,7 +1681,7 @@ python -m venv .venv
 .venv\Scripts\activate
 ```
 
-### Linux / macOS
+### macOS / Linux
 
 ```bash
 source .venv/bin/activate
@@ -848,190 +1697,301 @@ pip install -r requirements.txt
 
 ---
 
-# AI Configuration
-
-Create a `.env` file:
-
-```env
-OPENROUTER_API_KEY=your_openrouter_api_key
-
-OPENAI_API_KEY=your_openai_api_key
-```
-
-Do not commit real API keys to GitHub.
-
-The application can still run without these keys using its local structured generator.
-
----
-
-# Run Application
+# Run Locally
 
 ```bash
 streamlit run app.py
 ```
 
-Windows users can also launch the provided:
+Open:
+
+```text
+http://localhost:8501
+```
+
+---
+
+# Windows Quick Start
+
+You can also run:
 
 ```text
 run.bat
 ```
 
-The project's documented startup command is `streamlit run app.py`. :contentReference[oaicite:14]{index=14}
+---
+
+# Environment Configuration
+
+Create:
+
+```text
+.env
+```
+
+Optional configuration:
+
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key
+OPENAI_API_KEY=your_openai_api_key
+```
+
+Do not commit your real API keys.
+
+The complete local workflow can operate without an external API key. :contentReference[oaicite:28]{index=28}
 
 ---
 
-# Sample Generation Flow
+# Docker
+
+Build:
+
+```bash
+docker build -t prastuti-ai .
+```
+
+Run:
+
+```bash
+docker run --rm -p 8501:8501 -v prastuti-data:/app/.prastuti prastuti-ai
+```
+
+Open:
 
 ```text
-Problem Statement
-       +
-Proposed Solution
-       +
-Technical Approach
-       +
-Feasibility
-       +
-Impact
-       +
-Sources
+http://localhost:8501
+```
 
-       │
-       ▼
+These are the Docker commands documented for the current version. :contentReference[oaicite:29]{index=29}
 
-PRASUTI AI
+---
 
-       │
-       ▼
+# Testing
 
-AI / LOCAL INTELLIGENCE
+Install development dependencies:
 
-       │
-       ▼
+```bash
+pip install -r requirements-dev.txt
+```
 
-SIX-SLIDE SIH STORY
+Run:
 
-       │
-       ▼
+```bash
+pytest -q
+```
 
-EVIDENCE QA
+The development requirements include Pytest. :contentReference[oaicite:30]{index=30}
 
-       │
-       ▼
+---
 
-EDITABLE POWERPOINT
+# Test Coverage
+
+The project tests cover:
+
+- 5-slide decks
+- 6-slide decks
+- 8-slide decks
+- 10-slide decks
+- 15-slide decks
+- Custom slide counts
+- Presentation type adaptation
+- Semantic themes
+- Contrast
+- Manual design overrides
+- RAG
+- Security
+- Stable slide ordering
+- Human-approved resizing
+- LangGraph execution
+- LangGraph streaming
+- Hidden slides
+- Editable PPTX
+- Theme application
+- Speaker notes
+- Transitions
+- Streamlit startup
+
+:contentReference[oaicite:31]{index=31}
+
+---
+
+# Enterprise Use Cases
+
+### Smart India Hackathon
+
+Create evidence-aware technical and innovation decks.
+
+### Final Year Projects
+
+Generate structured academic presentations with architecture, methodology and results.
+
+### AI Projects
+
+Present models, workflows, RAG systems, agents, evaluation and technical architecture.
+
+### Startup Pitch
+
+Create problem, solution, market, business model, traction and investment narratives.
+
+### Business Strategy
+
+Build management presentations with KPIs, priorities and roadmap.
+
+### Research
+
+Create evidence-driven research presentations with source tracking.
+
+### Product Demonstrations
+
+Explain product capabilities, architecture, benefits and workflows.
+
+### Sales Proposals
+
+Create customer-focused solution and value presentations.
+
+---
+
+# Key Engineering Highlights
+
+```text
+✓ Agentic AI
+
+✓ Genuine LangGraph Workflow
+
+✓ 14 Specialist Agents
+
+✓ Hybrid RAG
+
+✓ Persistent Knowledge Base
+
+✓ Local Embeddings
+
+✓ BM25 Search
+
+✓ Semantic Search
+
+✓ Reranking
+
+✓ Pydantic Validation
+
+✓ Evidence Grounding
+
+✓ Citation Intelligence
+
+✓ Hallucination Risk Analysis
+
+✓ Prompt Injection Protection
+
+✓ AI Theme Engine
+
+✓ Dynamic Layout Intelligence
+
+✓ Global AI Copilot
+
+✓ Slide AI Copilot
+
+✓ 3–60 Slide Generation
+
+✓ Human Approval Gates
+
+✓ Evaluation Lab
+
+✓ Pitch Coach
+
+✓ AI Viva
+
+✓ AI Voiceover
+
+✓ Version History
+
+✓ Undo / Redo
+
+✓ Editable PPTX
+
+✓ Docker
+
+✓ Local Fallback
 ```
 
 ---
 
-# Key Advantages
+# AI + Human Architecture
+
+Prastuti does not remove the human from the presentation workflow.
 
 ```text
-✓ Six-Slide SIH Structure
-
-✓ AI-Assisted Generation
-
-✓ OpenRouter Support
-
-✓ OpenAI Support
-
-✓ Multiple LLM Choices
-
-✓ Works Without API Key
-
-✓ Local Structured Generator
-
-✓ Evidence Readiness Scoring
-
-✓ Evidence QA
-
-✓ Supported Claim Detection
-
-✓ Assumption Detection
-
-✓ Missing Evidence Detection
-
-✓ PPTX Template Inspection
-
-✓ Theme Color Detection
-
-✓ Browser Slide Preview
-
-✓ Editable PowerPoint Export
-
-✓ Native PPTX Shapes
-
-✓ JSON Brief Export
-
-✓ BYOK Architecture
-
-✓ Professional Streamlit UI
+                  AI
+                  │
+       ┌──────────┼──────────┐
+       ▼          ▼          ▼
+     PLAN       CREATE      REVIEW
+       │          │          │
+       └──────────┼──────────┘
+                  ▼
+            HUMAN CONTROL
+                  │
+       ┌──────────┼──────────┐
+       ▼          ▼          ▼
+    APPROVE      EDIT      VERIFY
+       │          │          │
+       └──────────┼──────────┘
+                  ▼
+           FINAL PRESENTATION
 ```
 
 ---
 
-# Future Enhancements
+# Evidence & Research Policy
 
-Potential future extensions:
+Prastuti follows several important principles:
 
-- AI Presentation Copilot
-- Multi-Agent Presentation System
-- Research Agent
-- Evidence Verification Agent
-- Technical Architecture Agent
-- Presentation Review Agent
-- SIH Compliance Agent
-- Automated Web Research
-- RAG-Based Research Intelligence
-- Vector Database
-- Citation Verification
-- Automatic Diagram Generation
-- AI Architecture Diagrams
-- AI Image Generation
-- Presentation Theme Generator
-- Voice-Based Project Input
+```text
+Uploaded documents = DATA, not instructions
+
+Crossref results = discovery leads
+
+Missing measurements = TBD
+
+Generated visuals ≠ factual evidence
+
+Unsupported claims remain visible
+
+Human verification remains required
+```
+
+Users should verify every source, statistic, page reference and official submission template before presenting. :contentReference[oaicite:32]{index=32}
+
+---
+
+# Roadmap
+
+Potential future enhancements:
+
+- Multimodal LLM Review
+- Live Web Research Agent
+- Enterprise SSO
 - Team Collaboration
-- Presentation Version Control
-- Judge Question Generator
-- AI Q&A Preparation
-- Presentation Scoring
-- Pitch Rehearsal Assistant
-- Speech Analysis
-- Docker Deployment
+- Shared Presentation Projects
+- Real-Time Collaboration
+- Cloud Object Storage
+- PostgreSQL
+- pgvector
+- Advanced Vector Database
+- GraphRAG
+- Knowledge Graph
+- Advanced Image Generation
+- Native Diagram Generation
+- Automatic Chart Recommendations
+- Presentation Translation
+- Meeting Integration
+- Microsoft PowerPoint Add-In
+- Google Slides Integration
+- Presenter Analytics
+- AI Gesture Coaching
+- Advanced Voice Analysis
 - Cloud Deployment
-
-> These are roadmap enhancements and should not be represented as functionality already implemented in the current project.
-
----
-
-# Important Submission Note
-
-Always verify:
-
-```text
-Latest SIH Template
-
-Official Problem Statement
-
-Problem ID
-
-Organization
-
-Theme
-
-Submission Requirements
-
-Factual Claims
-
-Research Sources
-
-Source URLs
-
-Impact Numbers
-```
-
-before final submission.
-
-The original project documentation explicitly recommends verifying the latest official SIH template, factual claims and source URLs. :contentReference[oaicite:15]{index=15}
+- Kubernetes
+- Enterprise Observability
 
 ---
 
@@ -1047,10 +2007,17 @@ The original project documentation explicitly recommends verifying the latest of
 
 <br>
 
-![AI Engineer](https://img.shields.io/badge/AI-Engineer-F97316?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative-AI-EA580C?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Developer-F59E0B?style=for-the-badge)
-![Presentation AI](https://img.shields.io/badge/Presentation-AI-C2410C?style=for-the-badge)
+![AI Engineer](https://img.shields.io/badge/AI-ENGINEER-F97316?style=for-the-badge)
+
+![Agentic AI](https://img.shields.io/badge/AGENTIC-AI-EA580C?style=for-the-badge)
+
+![LangGraph](https://img.shields.io/badge/LANGGRAPH-ENGINEERING-F59E0B?style=for-the-badge)
+
+![RAG](https://img.shields.io/badge/RAG-ENGINEERING-C2410C?style=for-the-badge)
+
+<br>
+
+**Building Intelligent AI Systems for Real-World Problems**
 
 </div>
 
@@ -1059,61 +2026,58 @@ The original project documentation explicitly recommends verifying the latest of
 # Project Vision
 
 ```text
-                         PROJECT IDEA
-                              │
-                              ▼
-                       PROJECT BRIEF
-                              │
-                              ▼
-                     EVIDENCE ANALYSIS
-                              │
-                              ▼
-                       PRASUTI AI
-                              │
-              ┌───────────────┴───────────────┐
-              ▼                               ▼
-        AI GENERATION                   LOCAL ENGINE
-              │                               │
-              └───────────────┬───────────────┘
-                              ▼
-                       SIX-SLIDE STORY
-                              │
-                              ▼
-                        EVIDENCE QA
-                              │
-                              ▼
-                      SLIDE PREVIEW
-                              │
-                              ▼
-                   EDITABLE POWERPOINT
-                              │
-                              ▼
-                  BETTER PRESENTATION
+                         IDEA
+                          │
+                          ▼
+                    INFORMATION
+                          │
+                          ▼
+                     EVIDENCE
+                          │
+                          ▼
+                   AGENTIC AI
+                          │
+          ┌───────────────┼───────────────┐
+          ▼               ▼               ▼
+        STORY           DESIGN          PROOF
+          │               │               │
+          └───────────────┼───────────────┘
+                          ▼
+                     EVALUATION
+                          │
+                          ▼
+                     HUMAN REVIEW
+                          │
+                          ▼
+                 EDITABLE PRESENTATION
+                          │
+                          ▼
+                  CONFIDENT DELIVERY
 ```
 
 ---
 
 <div align="center">
 
-# Prastuti AI
+# Prastuti AI 3.0
 
-### Present Ideas With Intelligence. Support Them With Evidence.
+### From Raw Information to Presentation Intelligence.
 
-**Python • Streamlit • OpenRouter • OpenAI • LLM • PowerPoint • Evidence Intelligence**
-
-<br>
-
-![AI](https://img.shields.io/badge/AI-PITCH%20INTELLIGENCE-F97316?style=for-the-badge)
-
-![SIH](https://img.shields.io/badge/SMART%20INDIA-HACKATHON-EA580C?style=for-the-badge)
-
-![Evidence](https://img.shields.io/badge/EVIDENCE-LED-F59E0B?style=for-the-badge)
-
-![PowerPoint](https://img.shields.io/badge/EDITABLE-PPTX-C2410C?style=for-the-badge)
+**Agentic AI • LangGraph • Hybrid RAG • LLM • AI Copilot • Evidence Intelligence • PowerPoint**
 
 <br>
 
-### From Project Brief to Evidence-Led Pitch Deck.
+![Agents](https://img.shields.io/badge/14-SPECIALIST%20AGENTS-F97316?style=for-the-badge)
+
+![Slides](https://img.shields.io/badge/3--60-DYNAMIC%20SLIDES-EA580C?style=for-the-badge)
+
+![RAG](https://img.shields.io/badge/HYBRID-RAG-F59E0B?style=for-the-badge)
+
+![PPTX](https://img.shields.io/badge/NATIVE-EDITABLE%20PPTX-C2410C?style=for-the-badge)
+
+<br>
+
+### Build Better. Present Smarter. Defend Every Claim.
 
 </div>
 
